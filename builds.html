@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Builds — András Eipl</title>
+  <meta name="description" content="Hardware prototypes, systems architecture, and research tooling by András Eipl: BaryTwin desktop Real2Sim scanner, crisis-adaptive mobile payment architecture, and geospatial pipelines.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>(function(){try{var t=localStorage.getItem('ae_theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(_){}})();</script>
+</head>
+<body data-title-en="Builds — András Eipl" data-title-hu="Projektek — Eipl András">
+  <div class="dateline">
+    <div class="dateline-inner">
+      <span>BUDAPEST · 47.4979° N</span>
+      <span data-en="FIELD NOTES &amp; SYSTEMS" data-hu="TEREPJEGYZETEK ÉS RENDSZEREK">FIELD NOTES &amp; SYSTEMS</span>
+    </div>
+  </div>
+
+  <div class="container">
+    <header class="site-header">
+      <a href="index.html" class="site-brand">András Eipl</a>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Primary">
+          <a href="about.html" data-en="About" data-hu="Rólam">About</a>
+          <a href="research.html" data-en="Research" data-hu="Kutatás">Research</a>
+          <a href="builds.html" aria-current="page" data-en="Builds" data-hu="Projektek">Builds</a>
+          <a href="writing.html" data-en="Writing" data-hu="Írások">Writing</a>
+        </nav>
+        <div class="controls">
+          <button id="lang-toggle" class="ctrl-btn" type="button" aria-label="Switch language"><span id="lang-en" class="lang-active">EN</span><span class="lang-sep">/</span><span id="lang-hu">HU</span></button>
+          <button id="theme-toggle" class="ctrl-btn theme-btn" type="button" aria-label="Toggle theme">◐</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <h1 data-en="Builds" data-hu="Projektek">Builds</h1>
+      <p class="lead"
+         data-en="Hardware prototypes, systems design, and research tools. Most start with the same constraint: make it work without an enterprise budget."
+         data-hu="Hardverprototípusok, rendszertervek és kutatási eszközök. A közös korlát egyszerű: működjön megbízhatóan nagyvállalati büdzsé nélkül is.">
+        Hardware prototypes, systems design, and research tools. Most start with the same constraint: make it work without an enterprise budget.
+      </p>
+
+      <ul class="entry-list">
+        <li class="entry">
+          <div class="entry-head">
+            <h3 class="entry-title"
+                data-en="BaryTwin — Desktop Real2Sim Physical Digital Twin Scanner"
+                data-hu="BaryTwin — Asztali Real2Sim fizikai digitális iker szkenner">
+              BaryTwin — Desktop Real2Sim Physical Digital Twin Scanner
+            </h3>
+            <span class="entry-date"
+                  data-en="2026 → present"
+                  data-hu="2026 → jelen">
+              2026 → present
+            </span>
+          </div>
+          <p class="entry-desc"
+             data-en="Low-cost (~€145 / 55.5–62.5k HUF BOM) 3D-printed and laser-cut desktop station for 3–15 cm objects, targeting a 3–5 minute measurement cycle to produce simulator-ready .urdf, .mjcf, and .glb models."
+             data-hu="Alacsony költségű (~145 € / 55,5–62,5 ezer Ft BOM), 3D-nyomtatott és lézervágott asztali mérőállomás 3–15 cm-es tárgyakhoz, amely 3–5 perces mérési ciklus alatt szimulátor-kész .urdf, .mjcf és .glb modelleket állít elő.">
+            Low-cost (~€145 / 55.5–62.5k HUF BOM) 3D-printed and laser-cut desktop station for 3–15 cm objects, targeting a 3–5 minute measurement cycle to produce simulator-ready .urdf, .mjcf, and .glb models.
+          </p>
+
+          <div class="spec-grid">
+            <div class="spec-card">
+              <div class="spec-label"
+                   data-en="Mass &amp; 3D CoM"
+                   data-hu="Tömeg és 3D tömegközéppont">
+                Mass &amp; 3D CoM
+              </div>
+              <p class="spec-value"
+                 data-en="3× 1 kg HX711 load cells at 120° with tilt Z-height regression &amp; parallel-axis inertia transform."
+                 data-hu="3× 1 kg-os HX711 mérőcella 120°-os elrendezésben, billentéses Z-magasság regresszióval és Steiner-tételes tehetetlenségi transzformációval.">
+                3× 1 kg HX711 load cells at 120° with tilt Z-height regression &amp; parallel-axis inertia transform.
+              </p>
+            </div>
+
+            <div class="spec-card">
+              <div class="spec-label"
+                   data-en="Friction &amp; MuJoCo"
+                   data-hu="Súrlódás és MuJoCo">
+                Friction &amp; MuJoCo
+              </div>
+              <p class="spec-value"
+                 data-en="0–40° motorized tilt table (LSM6DSO IMU), 120 fps smartphone OpenCV Optical Flow + closed-loop MuJoCo dynamic friction fit."
+                 data-hu="0–40°-os motorizált billenőasztal (LSM6DSO IMU), 120 fps okostelefonos OpenCV Optical Flow + zárt hurkú MuJoCo dinamikus súrlódás-illesztés.">
+                0–40° motorized tilt table (LSM6DSO IMU), 120 fps smartphone OpenCV Optical Flow + closed-loop MuJoCo dynamic friction fit.
+              </p>
+            </div>
+
+            <div class="spec-card">
+              <div class="spec-label"
+                   data-en="Magnetic X-Ray"
+                   data-hu="Mágneses röntgen">
+                Magnetic X-Ray
+              </div>
+              <p class="spec-value"
+                 data-en="Z-axis 18-bit MMC5983MA magnetometer with SET/RESET degaussing &amp; single-dipole localization of hidden ferrous cores."
+                 data-hu="Z-tengelyes 18 bites MMC5983MA magnetométer SET/RESET lemágnesezéssel és rejtett ferromágneses magok egydipólusos lokalizációjával.">
+                Z-axis 18-bit MMC5983MA magnetometer with SET/RESET degaussing &amp; single-dipole localization of hidden ferrous cores.
+              </p>
+            </div>
+
+            <div class="spec-card">
+              <div class="spec-label"
+                   data-en="Grasp &amp; Export"
+                   data-hu="Megfogás és export">
+                Grasp &amp; Export
+              </div>
+              <p class="spec-value"
+                 data-en="CoACD convex hull decomposition, 2-finger Force-Closure grasp planner, direct URDF / MJCF / GLB export."
+                 data-hu="Valós CoACD konvex ütközőháló-bontás, kétujjas Force-Closure fogáspont-számítás, közvetlen URDF / MJCF / GLB export.">
+                CoACD convex hull decomposition, 2-finger Force-Closure grasp planner, direct URDF / MJCF / GLB export.
+              </p>
+            </div>
+          </div>
+
+          <p class="tech-stack"
+             data-en="ESP32-S3 (C++20) · 3× TMC2209 · Build123d CAD (13 valid bodies, 0 collisions) · FastAPI · React / Three.js / Rapier.js · MuJoCo"
+             data-hu="ESP32-S3 (C++20) · 3× TMC2209 · Build123d CAD (13 érvényes test, 0 ütközés) · FastAPI · React / Three.js / Rapier.js · MuJoCo">
+            ESP32-S3 (C++20) · 3× TMC2209 · Build123d CAD (13 valid bodies, 0 collisions) · FastAPI · React / Three.js / Rapier.js · MuJoCo
+          </p>
+
+          <div class="entry-meta">
+            <span class="badge badge-accent"
+                  data-en="Software, Firmware &amp; CAD Complete"
+                  data-hu="Szoftver, firmware és CAD kész">
+              Software, Firmware &amp; CAD Complete
+            </span>
+            <span class="badge"
+                  data-en="Next: FabLab Assembly &amp; Lab Validation"
+                  data-hu="Következő: FabLab összeszerelés és laborvalidáció">
+              Next: FabLab Assembly &amp; Lab Validation
+            </span>
+          </div>
+        </li>
+
+        <li class="entry">
+          <div class="entry-head">
+            <h3 class="entry-title"
+                data-en="Crisis-Adaptive Mobile Payment Architecture — Sudanese Case Study"
+                data-hu="Válságálló mobilfizetési architektúra — Szudáni esettanulmány">
+              Crisis-Adaptive Mobile Payment Architecture — Sudanese Case Study
+            </h3>
+            <span class="entry-date"
+                  data-en="2026 → 2027 · BSc Thesis"
+                  data-hu="2026 → 2027 · BSc szakdolgozat">
+              2026 → 2027 · BSc Thesis
+            </span>
+          </div>
+          <p class="entry-desc"
+             data-en="Business specification, cloud architecture, and relational data model for a mobile payment system built for war-torn Sudan (80% IT/BA engineering, 20% crisis context). Tackles three failure points where peacetime apps break down: tiered KYC with 90-day community attestation for displaced users without IDs, resilience during power and network outages, and multi-currency safeguards under hyperinflation."
+             data-hu="Üzleti specifikáció, felhőalapú architektúra és relációs adatmodell egy konfliktusálló szudáni mobilfizetési rendszerhez (80% IT/BA tervezés, 20% válságkontextus). Három olyan ponton javít a békeidős appokon, ahol azok elvéreznek: többlépcsős KYC és 90 napos közösségi tanúsítás okmány nélküli menekülteknek, működés szakadozó hálózat és áramkimaradás mellett, valamint többvalutás védelem hiperinfláció idején.">
+            Business specification, cloud architecture, and relational data model for a mobile payment system built for war-torn Sudan (80% IT/BA engineering, 20% crisis context). Tackles three failure points where peacetime apps break down: tiered KYC with 90-day community attestation for displaced users without IDs, resilience during power and network outages, and multi-currency safeguards under hyperinflation.
+          </p>
+          <div class="entry-meta">
+            <span class="badge">EN / HU</span>
+            <span class="badge"
+                  data-en="BSc Thesis · SZE"
+                  data-hu="BSc szakdolgozat · SZE">
+              BSc Thesis · SZE
+            </span>
+            <span class="badge badge-accent"
+                  data-en="Intersection: Geopolitics × Systems"
+                  data-hu="Metszéspont: Geopolitika × Rendszerek">
+              Intersection: Geopolitics × Systems
+            </span>
+          </div>
+        </li>
+
+        <li class="entry">
+          <div class="entry-head">
+            <h3 class="entry-title"
+                data-en="White Nile Flood &amp; Conflict Geospatial Pipeline"
+                data-hu="Fehér-Nílus árvíz- és konfliktustérképező adatfeldolgozás">
+              White Nile Flood &amp; Conflict Geospatial Pipeline
+            </h3>
+            <span class="entry-date">2026</span>
+          </div>
+          <p class="entry-desc"
+             data-en="Python and Google Earth Engine workflow combining NOAA PSL DMI time series, CHIRPS daily precipitation, Sentinel-2 NDWI water masks, and ACLED geolocated conflict events to map climate-induced violence along the Sudd wetland perimeter."
+             data-hu="Python és Google Earth Engine alapú elemző folyamat, amely a NOAA PSL DMI idősorait, a CHIRPS napi csapadékadatait, a Sentinel-2 NDWI vízmaszkokat és az ACLED konfliktuseseményeit összekapcsolva térképezi fel a klíma okozta erőszakot a Sudd-mocsárvidék peremén.">
+            Python and Google Earth Engine workflow combining NOAA PSL DMI time series, CHIRPS daily precipitation, Sentinel-2 NDWI water masks, and ACLED geolocated conflict events to map climate-induced violence along the Sudd wetland perimeter.
+          </p>
+          <div class="entry-meta">
+            <span class="badge">Python</span>
+            <span class="badge">Google Earth Engine</span>
+            <span class="badge">Sentinel-2 · ACLED</span>
+          </div>
+        </li>
+      </ul>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-links">
+        <a href="https://github.com/eandras12" target="_blank" rel="noopener" class="ed-link">GitHub</a>
+        <span class="sep">·</span>
+        <a href="https://www.linkedin.com/in/andras-eipl-13a910371" target="_blank" rel="noopener" class="ed-link">LinkedIn</a>
+        <span class="sep">·</span>
+        <a href="mailto:eiplandras12@gmail.com" class="ed-link">Email</a>
+      </div>
+      <span>© 2026 András Eipl</span>
+    </footer>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
