@@ -1,32 +1,31 @@
-# András Eipl — `eandras12.github.io`
+# András Eipl — Field Notes & Systems
 
-Zero-build statikus személyes oldal és kutatási PDF-archívum (**Field Notes / Editorial**, `EN / HU`, `Dark / Light`).
+Live site: **[eandras12.github.io](https://eandras12.github.io/)**
 
-## 1. Helyi előnézet
+Personal website and permanent research archive built with zero-build static HTML, CSS, and vanilla JavaScript (`EN / HU`, `Dark / Light`).
+
+## What's Inside
+
+- **Research & Archive (`research.html`, `pdfs/`)** — Permanently archived PDFs of security, migration, and climate-policy analyses (Migration Research Institute / MKI, Climate Policy Institute, TDK / 38th OTDK).
+- **Builds (`builds.html`)** — Hardware prototypes, systems architecture, and research tooling:
+  - **BaryTwin** — Desktop Real2Sim physical digital twin scanner for robotics (~€145 BOM, ESP32-S3, Build123d, MuJoCo).
+  - **Crisis-Adaptive Mobile Payment Architecture** — BSc thesis systems design for war-torn Sudan.
+  - **White Nile Flood & Conflict Geospatial Pipeline** — Python, Google Earth Engine, Sentinel-2 NDWI, and ACLED workflow.
+  - **CNC Spindle Thermal Monitoring & MQTT Verification** — Industry 4.0 cyber-physical alarm verification (`6.67% → 0.00%` FPR).
+  - **University AI Hub** — Local open-weight LLM gateway (Ollama / Qwen3) and institutional On-Prem vs. Cloud TCO study.
+- **Writing (`writing.html`, `writing/`)** — Field reports (including Erasmus+ fieldwork in Şanlıurfa, Türkiye, published in *Index.hu*) and technical build notes.
+- **About (`about.html`)** — Research roles, education, fellowships, and contact links.
+
+## Local Preview
+
 ```bash
-cd /Users/eiplandras/mester/github_site
 python3 -m http.server 8000
 ```
-Nyisd meg: `http://localhost:8000/`
 
-## 2. Élesítés GitHub Pages-en (`https://eandras12.github.io/`)
-1. Hozz létre GitHubon egy új, **public** repót pontosan **`eandras12.github.io`** néven (README és `.gitignore` nélkül, üresen).
-2. Futtasd a terminálban a `github_site` mappából:
-```bash
-cd /Users/eiplandras/mester/github_site
-git init -b main
-git add .
-git commit -m "Initial launch: Field Notes & Systems portfolio"
-git remote add origin https://github.com/eandras12/eandras12.github.io.git
-git push -u origin main
-```
-3. 1–2 perc múlva a GitHub Pages automatikusan élesíti a **`https://eandras12.github.io/`** címen (Settings → Pages alatt ellenőrizhető: Source = `Deploy from a branch`, `main` / `/ (root)`).
+Then open `http://localhost:8000/`.
 
-## 3. Frissítés később
-Ha új PDF-et vagy tartalmat adunk hozzá:
-```bash
-cd /Users/eiplandras/mester/github_site
-git add .
-git commit -m "Update content"
-git push
-```
+## Contact
+
+- Website: [eandras12.github.io](https://eandras12.github.io/)
+- LinkedIn: [linkedin.com/in/andras-eipl](https://www.linkedin.com/in/andras-eipl)
+- Email: `eiplandras12@gmail.com`
